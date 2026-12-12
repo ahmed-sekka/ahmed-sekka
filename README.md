@@ -3,7 +3,7 @@
 I build AI agents that can run in production on the JVM, and I look for the ways they break: multi-agent orchestration, human approvals, budget and tool policies, LLM security.
 
 - Creator of [AgentFlow4J](https://github.com/datallmhub/agentflow4j), a governed multi-agent runtime for Spring, now at 1.1 and on Maven Central.
-- Reported two high-severity vulnerabilities in Spring AI, both credited in the Spring security advisories.
+- Found two high-severity vulnerabilities in Spring AI and worked with the Spring team on the fixes. Both are credited in the Spring security advisories.
 - Contributor to [Spring AI](https://github.com/spring-projects/spring-ai): security research, bug fixes and pull requests.
 
 ### Security research
